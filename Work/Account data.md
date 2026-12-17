@@ -58,3 +58,4 @@ info@svitanok.nl - Nal0g.nl)svitanok2023
 migrant@nalog.nl - Nal0g.nl)migrant2023!
 boekhouding@nalog.nl - Nal0g.nl)buh2023@
 service@nalog.nl - Nal0g.nl)seminar
+jurist@nalog.nl - Dukaten82!
