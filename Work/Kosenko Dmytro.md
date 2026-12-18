@@ -23,5 +23,6 @@ Password: Creates in mail
 Login: d.kosenko@nalog.nl
 Password: **K^050316602203aj**
 
-
-
+### Windows Server
+Login: NALOGBV\d.kosenko
+Password: Dukaten82)
