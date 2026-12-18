@@ -1,7 +1,7 @@
 ### Teams: 
 Display name: Kosenko Dmytro
 Username: d.kosenko@nalog.nl
-Password: **K^050316602203aj**
+Password: K^050316602203aj
 
 ### Internal: - https://internal.nalog.nl/calls/
 Login: d.kosenko@nalog.nl
@@ -21,7 +21,7 @@ Password: Creates in mail
 
 ### CRM
 Login: d.kosenko@nalog.nl
-Password: **K^050316602203aj**
+Password: K^050316602203aj
 
 ### Windows Server
 Login: NALOGBV\d.kosenko
