@@ -6,4 +6,4 @@
 
 **TikTok**
 Логин: pr@nalog.nl
-Пароль: Nal0g.nl)
+Пароль: Nal0g.nl
