@@ -24,5 +24,5 @@ Login: d.kosenko@nalog.nl
 Password: K^050316602203aj
 
 ### Windows Server
-Login: NALOGBV\d.kosenko
+Login: NALOGBV\dkosenko
 Password: Dukaten82)
